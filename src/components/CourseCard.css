@@ -1,0 +1,71 @@
+.course-card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 24px;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.course-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0078d4, #005a9e);
+}
+
+.course-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  border-color: rgba(0, 120, 212, 0.2);
+}
+
+.course-card h3 {
+  margin-top: 0;
+  color: #202020;
+  font-size: 1.4em;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.short-desc {
+  color: #605e5c;
+  margin: 12px 0;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.duration {
+  font-weight: 600;
+  color: #0078d4;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.view-details-btn {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  width: 100%;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.view-details-btn:hover {
+  background-color: #106ebe;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.3);
+}
